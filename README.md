@@ -47,6 +47,10 @@ How the fraction of people ever infected by the virus changes as we change R0
 
 ### Slowdown at R0 = 1
 
+<p align="center">
+  <img src="final_size_zoom_log.png" width="600">
+</p>
+
 We can see that at R0 = 1, the simulation gives a lower value than the theory. This is because the outbreak had not finished within 3000 days. On further analysis we can see that only 6.7% of the theoretical value was reached at day 3000 (for I0 = 1e-7), and it took 118,362 days, or about 324 years, to reach 99% of the theoretical value. We also found that each 10-fold decrease in the seed made it take √10 times longer to get within 1%.
 
 Why R0 = 1? Because at R0 = 1 each infected person infects almost exactly one other, so the outbreak fades very slowly.
@@ -57,6 +61,4 @@ Why R0 = 1? Because at R0 = 1 each infected person infects almost exactly one ot
 | 1e-6 | 21.0% | 37,430 (103 years) |
 | 1e-7 | 6.7% | 118,362 (324 years) |
 
-<p align="center">
-  <img src="final_size_zoom_log.png" width="600">
-</p>
+
